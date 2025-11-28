@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="dark_bg">#1A1A2E</color>
+    <color name="card_bg">#16213E</color>
+    <color name="accent_pink">#E94560</color>
+    <color name="accent_green">#4CAF50</color>
+    <color name="accent_blue">#2196F3</color>
+    <color name="accent_orange">#FF9800</color>
+    <color name="accent_purple">#9C27B0</color>
+    <color name="text_white">#FFFFFF</color>
+    <color name="text_gray">#888888</color>
+    <color name="black">#000</color>
+
+</resources>
+

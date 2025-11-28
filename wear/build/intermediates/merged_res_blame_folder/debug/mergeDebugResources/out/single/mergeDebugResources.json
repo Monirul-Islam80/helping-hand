@@ -1,0 +1,62 @@
+[
+    {
+        "merged": "com.monirul.helpinghand.wear-debug-28:/drawable_img.png.flat",
+        "source": "com.monirul.helpinghand.wear-main-30:/drawable/img.png"
+    },
+    {
+        "merged": "C:\\Users\\DELL\\.gradle\\daemon\\8.13\\com.monirul.helpinghand.wear-debug-28:\\drawable_ic_launcher_foreground.xml.flat",
+        "source": "C:\\Users\\DELL\\.gradle\\daemon\\8.13\\com.monirul.helpinghand.wear-main-30:\\drawable\\ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "com.monirul.helpinghand.wear-debug-28:/drawable_btn_circle_dark_gray.xml.flat",
+        "source": "com.monirul.helpinghand.wear-main-30:/drawable/btn_circle_dark_gray.xml"
+    },
+    {
+        "merged": "com.monirul.helpinghand.wear-debug-28:/drawable_ic_minus.xml.flat",
+        "source": "com.monirul.helpinghand.wear-main-30:/drawable/ic_minus.xml"
+    },
+    {
+        "merged": "C:\\Users\\DELL\\.gradle\\daemon\\8.13\\com.monirul.helpinghand.wear-debug-28:\\drawable_btn_circle_purple.xml.flat",
+        "source": "C:\\Users\\DELL\\.gradle\\daemon\\8.13\\com.monirul.helpinghand.wear-main-30:\\drawable\\btn_circle_purple.xml"
+    },
+    {
+        "merged": "com.monirul.helpinghand.wear-debug-28:/layout_activity_main.xml.flat",
+        "source": "com.monirul.helpinghand.wear-main-30:/layout/activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\DELL\\.gradle\\daemon\\8.13\\com.monirul.helpinghand.wear-debug-28:\\mipmap-hdpi_ic_launcher.xml.flat",
+        "source": "C:\\Users\\DELL\\.gradle\\daemon\\8.13\\com.monirul.helpinghand.wear-main-30:\\mipmap-hdpi\\ic_launcher.xml"
+    },
+    {
+        "merged": "C:\\Users\\DELL\\.gradle\\daemon\\8.13\\com.monirul.helpinghand.wear-debug-28:\\mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "C:\\Users\\DELL\\.gradle\\daemon\\8.13\\com.monirul.helpinghand.wear-main-30:\\mipmap-anydpi-v26\\ic_launcher.xml"
+    },
+    {
+        "merged": "C:\\Users\\DELL\\.gradle\\daemon\\8.13\\com.monirul.helpinghand.wear-debug-28:\\drawable_btn_circle_pink.xml.flat",
+        "source": "C:\\Users\\DELL\\.gradle\\daemon\\8.13\\com.monirul.helpinghand.wear-main-30:\\drawable\\btn_circle_pink.xml"
+    },
+    {
+        "merged": "C:\\Users\\DELL\\.gradle\\daemon\\8.13\\com.monirul.helpinghand.wear-debug-28:\\layout_activity_main.xml.flat",
+        "source": "C:\\Users\\DELL\\.gradle\\daemon\\8.13\\com.monirul.helpinghand.wear-main-30:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\DELL\\.gradle\\daemon\\8.13\\com.monirul.helpinghand.wear-debug-28:\\drawable_btn_circle_blue.xml.flat",
+        "source": "C:\\Users\\DELL\\.gradle\\daemon\\8.13\\com.monirul.helpinghand.wear-main-30:\\drawable\\btn_circle_blue.xml"
+    },
+    {
+        "merged": "C:\\Users\\DELL\\.gradle\\daemon\\8.13\\com.monirul.helpinghand.wear-debug-28:\\drawable_btn_circle_orange.xml.flat",
+        "source": "C:\\Users\\DELL\\.gradle\\daemon\\8.13\\com.monirul.helpinghand.wear-main-30:\\drawable\\btn_circle_orange.xml"
+    },
+    {
+        "merged": "com.monirul.helpinghand.wear-debug-28:/drawable_ic_mute.xml.flat",
+        "source": "com.monirul.helpinghand.wear-main-30:/drawable/ic_mute.xml"
+    },
+    {
+        "merged": "com.monirul.helpinghand.wear-debug-28:/drawable_plus_solid_full.xml.flat",
+        "source": "com.monirul.helpinghand.wear-main-30:/drawable/plus_solid_full.xml"
+    },
+    {
+        "merged": "com.monirul.helpinghand.wear-debug-28:/drawable_bg_volume_panel_gold.xml.flat",
+        "source": "com.monirul.helpinghand.wear-main-30:/drawable/bg_volume_panel_gold.xml"
+    }
+]

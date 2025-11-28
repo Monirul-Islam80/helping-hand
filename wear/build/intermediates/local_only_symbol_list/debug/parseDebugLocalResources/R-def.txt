@@ -1,0 +1,33 @@
+R_DEF: Internal format may change without notice
+local
+color accent_blue
+color accent_green
+color accent_orange
+color accent_pink
+color accent_purple
+color black
+color card_bg
+color dark_bg
+color text_gray
+color text_white
+drawable bg_volume_panel_gold
+drawable btn_circle_blue
+drawable btn_circle_dark_gray
+drawable btn_circle_orange
+drawable btn_circle_pink
+drawable btn_circle_purple
+drawable ic_launcher_foreground
+drawable ic_minus
+drawable ic_mute
+drawable img
+drawable plus_solid_full
+id btnMute
+id btnP1
+id btnP2
+id btnP3
+id btnVolDown
+id btnVolUp
+id volumeControl
+layout activity_main
+mipmap ic_launcher
+string app_name

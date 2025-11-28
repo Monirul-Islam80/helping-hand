@@ -1,0 +1,4 @@
+com.monirul.helpinghand.test.wear-androidTest-0 C:\Users\DELL\AndroidStudioProjects\helpinghand\wear\build\generated\res\resValues\androidTest\debug
+com.monirul.helpinghand.test.wear-mergeDebugAndroidTestResources-1 C:\Users\DELL\AndroidStudioProjects\helpinghand\wear\build\intermediates\incremental\debugAndroidTest\mergeDebugAndroidTestResources\merged.dir
+com.monirul.helpinghand.test.wear-mergeDebugAndroidTestResources-2 C:\Users\DELL\AndroidStudioProjects\helpinghand\wear\build\intermediates\incremental\debugAndroidTest\mergeDebugAndroidTestResources\stripped.dir
+com.monirul.helpinghand.test.wear-debugAndroidTest-3 C:\Users\DELL\AndroidStudioProjects\helpinghand\wear\build\intermediates\merged_res\debugAndroidTest\mergeDebugAndroidTestResources

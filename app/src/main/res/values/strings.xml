@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Helping Hand</string>
+    <string name="accessibility_description">Helping Hand uses accessibility to perform automated taps on screen. Enable this service to allow the app to click on positions you have set.</string>
+</resources>
